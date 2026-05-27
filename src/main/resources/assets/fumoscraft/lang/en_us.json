@@ -1,0 +1,11 @@
+{
+  "itemGroup.fumoscraft": "Fumos",
+  "block.fumoscraft.test_fumo": "Template Fumo",
+  "block.fumoscraft.acidnt31_candy": "Unknown Candy",
+  "block.fumoscraft.koishi_fumo": "Koishi Fumo",
+
+  "fumoscraft.configuration.title": "FumosCraft Configs",
+  "fumoscraft.configuration.section.fumoscraft.common.toml": "FumosCraft Configs",
+  "fumoscraft.configuration.section.fumoscraft.common.toml.title": "FumosCraft Configs",
+  "fumoscraft.configuration.items": "Item List"
+}
